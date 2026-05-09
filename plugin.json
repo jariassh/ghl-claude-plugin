@@ -1,0 +1,25 @@
+{
+  "name": "ghl-claude-plugin",
+  "version": "0.1.0",
+  "description": "Skills de GoHighLevel para Claude Code — configuración de agentes IA, calendarios, workflows, pipelines y más, basadas en la documentación oficial de GHL.",
+  "author": "Jonathan Arias (jariassh)",
+  "repository": "https://github.com/jariassh/ghl-claude-plugin",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "ghl",
+      "path": "skills/ghl/SKILL.md",
+      "description": "Índice raíz GHL — enruta al sub-skill correcto según la tarea"
+    },
+    {
+      "name": "ghl-agents",
+      "path": "skills/ghl-agents/SKILL.md",
+      "description": "Agente IA conversacional: prompts, Bot Goals, multi-calendario, Human Handover"
+    },
+    {
+      "name": "ghl-calendars",
+      "path": "skills/ghl-calendars/SKILL.md",
+      "description": "Calendarios: tipos, disponibilidad, notificaciones, calendarios externos"
+    }
+  ]
+}

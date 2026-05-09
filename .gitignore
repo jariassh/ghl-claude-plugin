@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Claude Code local
+*.local.md
+.claude/
+
+# Archivos de sesión y configuración local — no forman parte del plugin
+CONTEXT.md
+CLAUDE.md
+docs/

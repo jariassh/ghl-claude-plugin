@@ -1,0 +1,13 @@
+{
+  "name": "ghl-claude-plugin",
+  "description": "Skills de GoHighLevel para Claude Code — agentes IA, calendarios, workflows y más, basadas en la documentación oficial de GHL.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jonathan Arias",
+    "email": "jariash.freelancer@gmail.com"
+  },
+  "homepage": "https://github.com/jariassh/ghl-claude-plugin",
+  "repository": "https://github.com/jariassh/ghl-claude-plugin",
+  "license": "MIT",
+  "keywords": ["gohighlevel", "ghl", "crm", "ai-agent", "skills", "claude-code"]
+}
