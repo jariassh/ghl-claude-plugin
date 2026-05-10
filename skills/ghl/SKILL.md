@@ -11,14 +11,15 @@ Skill raíz para cualquier trabajo en GoHighLevel. No repite contenido — enrut
 
 ## Sub-Skills disponibles
 
-| Tarea                                                                     | Sub-skill       |
-| ------------------------------------------------------------------------- | --------------- |
-| Agente IA conversacional: prompts, acciones, escenarios, multi-calendario | `ghl-agents`    |
-| Calendarios: configuración, disponibilidad, ubicación, notificaciones     | `ghl-calendars` |
-| Pipelines y etapas de oportunidades                                       | _(pendiente)_   |
-| Sitios web, funnels, SEO en GHL                                           | _(pendiente)_   |
-| Automatizaciones y workflows                                              | _(pendiente)_   |
-| Correo con dominio propio (DKIM, SPF, DMARC)                              | _(pendiente)_   |
+| Tarea                                                                     | Sub-skill           |
+| ------------------------------------------------------------------------- | ------------------- |
+| Agente IA conversacional: prompts, acciones, escenarios, multi-calendario | `ghl-agents`        |
+| Calendarios: configuración, disponibilidad, ubicación, notificaciones     | `ghl-calendars`     |
+| Campos personalizados de contacto: tipos, keys, variables, Contact Info   | `ghl-custom-fields` |
+| Pipelines y etapas de oportunidades                                       | _(pendiente)_       |
+| Sitios web, funnels, SEO en GHL                                           | _(pendiente)_       |
+| Automatizaciones y workflows                                              | _(pendiente)_       |
+| Correo con dominio propio (DKIM, SPF, DMARC)                              | _(pendiente)_       |
 
 ## Principio fundamental: nunca hardcodear
 
